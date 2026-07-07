@@ -49,25 +49,51 @@ export const Login = () => {
       }
     },[token])
   return (
-  <form onSubmit={onSubmitHandler} className='flex flex-col items-center w-[90%] sm:max-w-96 m-auto mt-14 gap-4 text-gray-800 '>
-    <div className='inline-flex items-center gap-2 mt-2 mb-10 '>
-      <p className='prata-regular text-3xl '>{currentState}</p>
-      <hr className='border-none h-[1.5px] w-8 bg-gray-800' />
-
-    </div>
-
-   {currentState === 'Login'? '':  <input onChange={(e)=>setName(e.target.value)} value={name} type='text' className='w-full px-3 py-2 border bg-gray-100 ' placeholder='Name'/>}
-    <input onChange={(e)=>setEmail(e.target.value)} value={email} type='email' className='w-full px-3 py-2 border bg-gray-100 ' placeholder='E-Mail' required/>
-    <input onChange={(e)=>setPassword(e.target.value)} value={password} type='password' className='w-full px-3 py-2 border bg-gray-100 ' placeholder='Password' required/>
-      <div className='w-full flex justify-between text-sm mt-[-8px]'>
-        <p className='cursor-pointer '>Forget your password?</p>
-        {
-         currentState === 'Login'? <p onClick={()=>setCurrentState('Sign Up')} className='cursor-pointer'>Create Account</p>: <p onClick={()=>setCurrentState('Login')} className='cursor-pointer'>Login here</p>
-        }
+    <form onSubmit={onSubmitHandler} className='flex flex-col items-center w-[90%] sm:max-w-md m-auto mt-14 mb-20 gap-4 text-charcoal bg-white p-8 border border-gray-100 rounded-2xl shadow-xs'>
+      <div className='flex flex-col items-center gap-2 mt-2 mb-8'>
+        <h2 className='font-prata text-3xl font-semibold text-crimson uppercase tracking-wider'>{currentState}</h2>
+        <div className='w-12 h-[1.5px] bg-gold mt-1' />
       </div>
-      <button className='bg-black text-white font-light  px-8 py-2 mt-4 active:bg-gray-500'> {currentState === 'Login'?'Sign In':'Sign Up'} </button>
-  </form>
 
-
+      {currentState === 'Login' ? '' : (
+        <input 
+          onChange={(e) => setName(e.target.value)} 
+          value={name} 
+          type='text' 
+          className='w-full px-4 py-2.5 border border-gray-200 focus:border-gold outline-none rounded-lg text-sm bg-white transition-colors duration-200' 
+          placeholder='Name'
+          required
+        />
+      )}
+      <input 
+        onChange={(e) => setEmail(e.target.value)} 
+        value={email} 
+        type='email' 
+        className='w-full px-4 py-2.5 border border-gray-200 focus:border-gold outline-none rounded-lg text-sm bg-white transition-colors duration-200' 
+        placeholder='E-Mail' 
+        required
+      />
+      <input 
+        onChange={(e) => setPassword(e.target.value)} 
+        value={password} 
+        type='password' 
+        className='w-full px-4 py-2.5 border border-gray-200 focus:border-gold outline-none rounded-lg text-sm bg-white transition-colors duration-200' 
+        placeholder='Password' 
+        required
+      />
+      
+      <div className='w-full flex justify-between text-xs text-gray-500 mt-1'>
+        <p className='cursor-pointer hover:text-gold transition-colors'>Forgot your password?</p>
+        {currentState === 'Login' ? (
+          <p onClick={() => setCurrentState('Sign Up')} className='cursor-pointer hover:text-gold transition-colors font-semibold text-crimson'>Create Account</p>
+        ) : (
+          <p onClick={() => setCurrentState('Login')} className='cursor-pointer hover:text-gold transition-colors font-semibold text-crimson'>Login Here</p>
+        )}
+      </div>
+      
+      <button className='bg-crimson hover:bg-crimson-dark text-white font-semibold text-xs tracking-widest uppercase py-3 px-8 rounded-lg shadow-md hover:shadow-lg transition-all duration-300 w-full mt-4 active:scale-97 cursor-pointer'>
+        {currentState === 'Login' ? 'Sign In' : 'Sign Up'}
+      </button>
+    </form>
   )
 }

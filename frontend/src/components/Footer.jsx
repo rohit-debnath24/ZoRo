@@ -1,42 +1,56 @@
 import React from 'react'
-import { assets } from '../assets/assets'
 
 const Footer = () => {
     return (
-        <div>
-
-            <div className='flex flex-col sm:grid grid-cols-[3fr_1fr_1fr] gap-14 my-10 mt-40 text-sm  '>
-                <div className='flex gap-4'>
-                    <img src={assets.logo} className='w-60 h-30 my-3' alt='' />
-                    <p className='w-full py-4 md:w-2/3 text-gray-600'>
-                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Exercitationem laborum voluptate eaque! Lorem ipsum dolor sit amet consectetur adipisicing elit. Dignissimos, consectetur! Eligendi tempora</p>
+        <footer className='bg-charcoal text-white/90 px-4 sm:px-[5vw] md:px-[7vw] lg:px-[9vw] pt-16 pb-8 mt-24 border-t border-gold/10'>
+            <div className='flex flex-col sm:grid grid-cols-[2fr_1fr_1fr] gap-12 text-sm'>
+                {/* Brand Column */}
+                <div className='flex flex-col gap-4'>
+                    <div className='flex items-center gap-2 select-none'>
+                        <svg className="w-6 h-6 text-gold" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M50 5C52 18 48 18 50 30C52 18 48 18 50 5Z" stroke="currentColor" strokeWidth="4" strokeLinecap="round"/>
+                            <path d="M50 95C48 82 52 82 50 70C48 82 52 82 50 95Z" stroke="currentColor" strokeWidth="4" strokeLinecap="round"/>
+                            <path d="M5 50C18 48 18 52 30 50C18 48 18 52 5 50Z" stroke="currentColor" strokeWidth="4" strokeLinecap="round"/>
+                            <path d="M95 50C82 52 82 48 70 50C82 52 82 48 95 50Z" stroke="currentColor" strokeWidth="4" strokeLinecap="round"/>
+                            <circle cx="50" cy="50" r="10" stroke="currentColor" strokeWidth="4"/>
+                            <circle cx="50" cy="50" r="4" fill="currentColor"/>
+                        </svg>
+                        <span className="font-prata text-2xl tracking-widest text-gold font-semibold lowercase">koskii</span>
+                    </div>
+                    <p className='text-gray-400 max-w-sm leading-relaxed'>
+                        Celebrating a decade of premium design, Koskii is your ultimate destination for luxury Indian traditional wear. We specialize in bringing handpicked sarees, lehengas, and unstitched dress materials to redefine your festive look.
+                    </p>
                 </div>
-                <div  >
-                    <p className='text-xl font-medium mb-5'>COMPANY</p>
-                    <ul className='flex flex-col gap-1 text-gray-600'>
-                        <li>Home</li>
-                        <li>About Us</li>
-                        <li>Delivery</li>
-                        <li>Privacy policy</li>
-                    </ul>
 
+                {/* Company Links Column */}
+                <div>
+                    <p className='text-gold font-semibold tracking-wider mb-5 uppercase text-xs'>Company</p>
+                    <ul className='flex flex-col gap-2.5 text-gray-400'>
+                        <li className='hover:text-gold cursor-pointer transition-colors duration-200'>Home</li>
+                        <li className='hover:text-gold cursor-pointer transition-colors duration-200'>About Us</li>
+                        <li className='hover:text-gold cursor-pointer transition-colors duration-200'>Delivery Policy</li>
+                        <li className='hover:text-gold cursor-pointer transition-colors duration-200'>Privacy Policy</li>
+                    </ul>
                 </div>
-                <div >
-                    <p className='text-xl font-medium mb-5'>GET IN TOUCH</p>
-                    <ul className='flex flex-col gap-1 text-gray-600'>
-                        <li>Phone number-7029089847</li>
-                        <li>Email-SujataDebnath@gmail.com</li>
-                        <li>Instagram</li>
 
+                {/* Contact Column */}
+                <div>
+                    <p className='text-gold font-semibold tracking-wider mb-5 uppercase text-xs'>Get In Touch</p>
+                    <ul className='flex flex-col gap-2.5 text-gray-400'>
+                        <li className='hover:text-gold transition-colors duration-200'>Call: +91 7029089847</li>
+                        <li className='hover:text-gold transition-colors duration-200'>Email: SujataDebnath@gmail.com</li>
+                        <li className='hover:text-gold transition-colors duration-200'>Instagram: @koskii_ethnic</li>
                     </ul>
-
                 </div>
             </div>
-            <div>
-                <hr/>
-                <p className='py-5 text-center text-sm'>All Copyrights Reserved @ Rohit Debnath</p>
+
+            {/* Copyright block */}
+            <div className='mt-16 pt-6 border-t border-white/5'>
+                <p className='text-center text-xs text-gray-500'>
+                    All Copyrights Reserved © 2026 Koskii. Designed by Rohit Debnath.
+                </p>
             </div>
-        </div>
+        </footer>
     )
 }
 

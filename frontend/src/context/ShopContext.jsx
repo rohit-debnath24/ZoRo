@@ -17,6 +17,29 @@ const ShopContextProvider = (props) => {
     const[products,setProducts]=useState([])
     const navigate =useNavigate();
     const[token,setToken]=useState('')
+    const [wishlist, setWishlist] = useState(() => {
+        try {
+            const saved = localStorage.getItem('wishlist');
+            return saved ? JSON.parse(saved) : [];
+        } catch {
+            return [];
+        }
+    });
+
+    const toggleWishlist = (productId) => {
+        setWishlist(prev => {
+            let updated;
+            if (prev.includes(productId)) {
+                updated = prev.filter(id => id !== productId);
+                toast.info('Removed from wishlist');
+            } else {
+                updated = [...prev, productId];
+                toast.success('Added to wishlist');
+            }
+            localStorage.setItem('wishlist', JSON.stringify(updated));
+            return updated;
+        });
+    };
 
 
     const addToCart = async(itemId,size)=>{
@@ -156,8 +179,8 @@ const getUserCart = async(token)=>{
         cartItems,setCartItems,addToCart,
         getCartCount,updateQuantity,
         getCartAmount,navigate,backend_url,
-        setToken,token
-    
+        setToken,token,
+        wishlist,toggleWishlist
     }
 
     

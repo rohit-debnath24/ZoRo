@@ -82,64 +82,69 @@ const PlaceOrder = () => {
     }
   }
   return (
-    <form onSubmit={onSubmitHandler} className='flex flex-col sm:flex-row justify-between gap-4 sm:pt-5 sm: pt-14 min-h-[80vh] border-t'>
+    <form onSubmit={onSubmitHandler} className='flex flex-col md:flex-row justify-between gap-12 pt-14 px-4 sm:px-[5vw] md:px-[7vw] lg:px-[9vw] pb-20 border-t border-gray-100'>
       {/* ------Left-Side------ */}
-      <div className='flex flex-col gap-4 w-full sm:max-w-[480px] '>
-        <div className='text-xl sm:text-2xl my-3'>
+      <div className='flex flex-col gap-4 w-full md:max-w-[480px]'>
+        <div className='mb-6'>
           <Title text1={'DELIVERY'} text2={'INFORMATION'} />
-
         </div>
-        <div className=' flex gap-3  '>
-          <input required onChange={onChangeHandler} name='firstName' value={formData.firstName} type='text' className='border border-gray-300 rounded py-1.5 px-3.5 w-full ' id="" placeholder="First Name" />
-          <input required onChange={onChangeHandler} name='lastName' value={formData.lastName} type='text' className='border border-gray-300 rounded py-1.5 px-3.5 w-full ' id="" placeholder="Last Name" />
+        <div className='flex gap-3'>
+          <input required onChange={onChangeHandler} name='firstName' value={formData.firstName} type='text' className='border border-gray-200 focus:border-gold outline-none rounded-lg py-2.5 px-4 w-full text-sm transition-colors duration-200' placeholder="First Name" />
+          <input required onChange={onChangeHandler} name='lastName' value={formData.lastName} type='text' className='border border-gray-200 focus:border-gold outline-none rounded-lg py-2.5 px-4 w-full text-sm transition-colors duration-200' placeholder="Last Name" />
         </div>
-        <input required onChange={onChangeHandler} name='email' value={formData.email} type='email' className='border border-gray-300 rounded py-1.5 px-3.5 w-full ' id="" placeholder="Email Address" />
-        <input required onChange={onChangeHandler} name='phone' value={formData.phone} type='number' className='border border-gray-300 rounded py-1.5 px-3.5 w-full ' id="" placeholder="Phone" />
-        <div className=' flex gap-3  '>
-          <input required onChange={onChangeHandler} name='zipcode' value={formData.zipcode} type='number' className='border border-gray-300 rounded py-1.5 px-3.5 w-full ' id="" placeholder="Zipcode" />
-          <input required onChange={onChangeHandler} name='country' value={formData.country} type='text' className='border border-gray-300 rounded py-1.5 px-3.5 w-full ' id="" placeholder="Country" />
+        <input required onChange={onChangeHandler} name='email' value={formData.email} type='email' className='border border-gray-200 focus:border-gold outline-none rounded-lg py-2.5 px-4 w-full text-sm transition-colors duration-200' placeholder="Email Address" />
+        <input required onChange={onChangeHandler} name='phone' value={formData.phone} type='number' className='border border-gray-200 focus:border-gold outline-none rounded-lg py-2.5 px-4 w-full text-sm transition-colors duration-200' placeholder="Phone" />
+        <div className='flex gap-3'>
+          <input required onChange={onChangeHandler} name='zipcode' value={formData.zipcode} type='number' className='border border-gray-200 focus:border-gold outline-none rounded-lg py-2.5 px-4 w-full text-sm transition-colors duration-200' placeholder="Zipcode" />
+          <input required onChange={onChangeHandler} name='country' value={formData.country} type='text' className='border border-gray-200 focus:border-gold outline-none rounded-lg py-2.5 px-4 w-full text-sm transition-colors duration-200' placeholder="Country" />
         </div>
-        <div className=' flex gap-3  '>
-          <input required onChange={onChangeHandler} name='city' value={formData.city} type='text' className='border border-gray-300 rounded py-1.5 px-3.5 w-full ' id="" placeholder="City " />
-          <input required onChange={onChangeHandler} name='state' value={formData.state} type='text' className='border border-gray-300 rounded py-1.5 px-3.5 w-full ' id="" placeholder="State" />
+        <div className='flex gap-3'>
+          <input required onChange={onChangeHandler} name='city' value={formData.city} type='text' className='border border-gray-200 focus:border-gold outline-none rounded-lg py-2.5 px-4 w-full text-sm transition-colors duration-200' placeholder="City" />
+          <input required onChange={onChangeHandler} name='state' value={formData.state} type='text' className='border border-gray-200 focus:border-gold outline-none rounded-lg py-2.5 px-4 w-full text-sm transition-colors duration-200' placeholder="State" />
         </div>
-        <input required onChange={onChangeHandler} name='street' value={formData.street} type='text' className='border border-gray-300 rounded py-1.5 px-3.5 w-full ' id="" placeholder="Street" />
-
-
+        <input required onChange={onChangeHandler} name='street' value={formData.street} type='text' className='border border-gray-200 focus:border-gold outline-none rounded-lg py-2.5 px-4 w-full text-sm transition-colors duration-200' placeholder="Street" />
       </div>
+
       {/* ----------RIGHT-SIDE--------- */}
-      <div className='flex-row'>
-
-        <div className='mt-8 min-w-80'>
+      <div className='flex-1 max-w-[500px]'>
+        <div className='bg-white border border-gray-100 rounded-2xl p-6 shadow-xs'>
           <CartTotal />
-
         </div>
-        <div className='mt-12 '>
-          <Title text1={"PAYMENT"} text2={"METHOD"} />
-          <div className='flex gap-3 flex-col lg:flex-row'>
-            <div className='flex items-center gap-3 border p-2 px-3 cursor-pointer '>
-              <p onClick={() => setMethod('stripe')} className={`min-w-3.5 h-3.5 border rounded-full ${method === 'stripe' ? 'bg-green-400' : ''}  `}></p>
-              <img className='h-5 mx-4' src={assets.stripe_logo} alt='' />
 
+        <div className='mt-12'>
+          <div className='mb-6'>
+            <Title text1={"PAYMENT"} text2={"METHOD"} />
+          </div>
+          <div className='flex flex-col gap-3'>
+            <div onClick={() => setMethod('stripe')} className={`flex items-center gap-3 border rounded-xl p-3 px-4 cursor-pointer hover:border-gold transition-colors duration-200 bg-white ${method === 'stripe' ? 'border-gold bg-gold/5' : 'border-gray-200'}`}>
+              <span className={`w-4 h-4 rounded-full border flex items-center justify-center ${method === 'stripe' ? 'border-gold' : 'border-gray-300'}`}>
+                {method === 'stripe' && <span className='w-2 h-2 rounded-full bg-gold' />}
+              </span>
+              <img className='h-5 mx-4' src={assets.stripe_logo} alt='Stripe' />
             </div>
-            <div className='flex items-center gap-3 border p-2 px-3 cursor-pointer '>
-              <p onClick={() => setMethod('razor')} className={`min-w-3.5 h-3.5 border rounded-full ${method === 'razor' ? 'bg-green-400' : ''}  `}></p>
-              <img className='h-5 mx-4' src={assets.razorpay_logo} alt='' />
 
+            <div onClick={() => setMethod('razor')} className={`flex items-center gap-3 border rounded-xl p-3 px-4 cursor-pointer hover:border-gold transition-colors duration-200 bg-white ${method === 'razor' ? 'border-gold bg-gold/5' : 'border-gray-200'}`}>
+              <span className={`w-4 h-4 rounded-full border flex items-center justify-center ${method === 'razor' ? 'border-gold' : 'border-gray-300'}`}>
+                {method === 'razor' && <span className='w-2 h-2 rounded-full bg-gold' />}
+              </span>
+              <img className='h-5 mx-4' src={assets.razorpay_logo} alt='Razorpay' />
             </div>
-            <div className='flex items-center gap-3 border p-2 px-3 cursor-pointer '>
-              <p onClick={() => setMethod('cod')} className={`min-w-3.5 h-3.5 border rounded-full  ${method === 'cod' ? 'bg-green-400' : ''}  `}></p>
-              <p className='text-gray-500 text-sm font-medium mx-4 '> CASH ON DELIVERY</p>
 
+            <div onClick={() => setMethod('cod')} className={`flex items-center gap-3 border rounded-xl p-3 px-4 cursor-pointer hover:border-gold transition-colors duration-200 bg-white ${method === 'cod' ? 'border-gold bg-gold/5' : 'border-gray-200'}`}>
+              <span className={`w-4 h-4 rounded-full border flex items-center justify-center ${method === 'cod' ? 'border-gold' : 'border-gray-300'}`}>
+                {method === 'cod' && <span className='w-2 h-2 rounded-full bg-gold' />}
+              </span>
+              <span className='text-charcoal/80 text-xs font-bold tracking-wider mx-4 uppercase'>CASH ON DELIVERY</span>
             </div>
           </div>
-
         </div>
-        <div className='w-full text-end mt-8 '>
-          <button type='submit' className='bg-black cursor-pointer text-white px-16 py-3 text-sm active:bg-gray-600'>PLACE ORDER</button>
+
+        <div className='w-full text-end mt-10'>
+          <button type='submit' className='bg-crimson hover:bg-crimson-dark text-white font-semibold text-xs tracking-widest uppercase py-4 px-12 rounded-lg shadow-md hover:shadow-lg transition-all duration-300 w-full text-center cursor-pointer'>
+            PLACE ORDER
+          </button>
         </div>
       </div>
-
     </form>
   )
 }

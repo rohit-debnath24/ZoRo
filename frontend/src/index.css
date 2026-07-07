@@ -1,30 +1,58 @@
 @import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&family=Prata&display=swap');
 
 @import "tailwindcss";
-a.active hr{
-  display:block;
+
+@theme {
+  --color-gold: #b2905a;
+  --color-gold-light: #d4af37;
+  --color-crimson: #8c1d2f;
+  --color-crimson-dark: #6e1220;
+  --color-ivory: #fcfbf8;
+  --color-charcoal: #2d2d2d;
+  --font-prata: "Prata", serif;
+  --font-outfit: "Outfit", sans-serif;
 }
 
-/* a.active {
-  background-color:darkblue;
-} */
-
-*{
-  font-family: Outfit;
+a.active hr {
+  display: block;
 }
+
+* {
+  font-family: 'Outfit', sans-serif;
+}
+
 .prata-regular {
   font-family: "Prata", serif;
   font-weight: 400;
   font-style: normal;
 }
 
-::-webkit-scrollbar{
-  display: none;
+::-webkit-scrollbar {
+  height: 6px;
+  width: 6px;
 }
 
-/* @media (max-width:640px){
-  a.active{
-    background-color: black;
-    color:white
-  }
-} */
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #b2905a;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #8c1d2f;
+}
+
+/* Category badging overlay styles */
+.badge-border {
+  border: 1.5px solid #b2905a;
+  padding: 3px;
+  background-clip: content-box;
+}
+
+.card-gold-gradient {
+  background: linear-gradient(135deg, #8c1d2f 0%, #6e1220 100%);
+  border: 1px solid #b2905a;
+}
