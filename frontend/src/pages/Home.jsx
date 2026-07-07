@@ -3,7 +3,7 @@ import Hero from '../components/Hero'
 import CategoryBadges from '../components/CategoryBadges'
 import StealTheDeal from '../components/StealTheDeal'
 import PromoBanner from '../components/PromoBanner'
-import MadeForSummer from '../components/MadeForSummer'
+import FeaturedCollection from '../components/FeaturedCollection'
 import LatestCollection from '../components/LatestCollection'
 import BestSeller from '../components/BestSeller'
 import OurPoliicy from '../components/OurPoliicy'
@@ -17,9 +17,7 @@ const Home = () => {
           <StealTheDeal/>
         </div>
         <PromoBanner/>
-        <div className='hidden sm:block'>
-          <MadeForSummer/>
-        </div>
+        <FeaturedCollection/>
         <LatestCollection/>
         <BestSeller/>
         <OurPoliicy/>
