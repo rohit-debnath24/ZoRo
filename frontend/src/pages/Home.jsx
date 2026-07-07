@@ -13,9 +13,13 @@ const Home = () => {
     <div className="pb-12">
         <Hero/>
         <CategoryBadges/>
-        <StealTheDeal/>
+        <div className='hidden sm:block'>
+          <StealTheDeal/>
+        </div>
         <PromoBanner/>
-        <MadeForSummer/>
+        <div className='hidden sm:block'>
+          <MadeForSummer/>
+        </div>
         <LatestCollection/>
         <BestSeller/>
         <OurPoliicy/>

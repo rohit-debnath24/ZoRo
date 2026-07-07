@@ -12,11 +12,12 @@ const BestSeller = () => {
     },[products])
   return (
     <div className='my-16 px-4 sm:px-[5vw] md:px-[7vw] lg:px-[9vw]'>
-        <div className='text-center py-6'>
-            <Title text1={"BEST"} text2={"SELLERS"}/>
-               <p className='w-3/4 m-auto text-xs sm:text-sm md:text-base text-gray-500 max-w-2xl'>Selected favorites from our customers, representing the highest standards of hand-woven sarees and luxury silhouettes.</p>
+        <div className='text-center py-6 mb-4'>
+            <h2 className="font-prata text-xl sm:text-2xl md:text-3xl tracking-widest text-crimson font-bold uppercase">
+              Bestsellers
+            </h2>
         </div>
-          <div className='grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-4 gap-y-6'>
+        <div className='grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-x-4 gap-y-8'>
 
                     {
                         bestSeller.map((item, index) => (
