@@ -97,7 +97,7 @@ const Product = () => {
           
           <div className='text-xs text-gray-500 mt-6 flex flex-col gap-2'>
             <p className='flex items-center gap-2'>
-              <span className='w-1.5 h-1.5 rounded-full bg-gold' /> 100% Original Product from Koskii stores.
+              <span className='w-1.5 h-1.5 rounded-full bg-gold' /> 100% Original Product from Sujata Threads stores.
             </p>
             <p className='flex items-center gap-2'>
               <span className='w-1.5 h-1.5 rounded-full bg-gold' /> Cash on delivery is available.

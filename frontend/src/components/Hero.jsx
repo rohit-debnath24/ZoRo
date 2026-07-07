@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react'
 import { Link } from 'react-router-dom'
-import koskii_hero_1 from '../assets/koskii_hero_1.png'
+import sujata_threads_hero_1 from '../assets/sujata_threads_hero_1.png'
 import about_img from '../assets/about_img.png'
 
 const Hero = () => {
@@ -8,8 +8,8 @@ const Hero = () => {
 
   const slides = [
     {
-      image: koskii_hero_1,
-      tagline: "Celebrating a Decade of Koskii",
+      image: sujata_threads_hero_1,
+      tagline: "Celebrating a Decade of Sujata Threads",
       title: "FLAT 30% - 50% OFF",
       sub: "SAREES | DRESS MATERIALS | KURTA SETS | LEHENGAS | PURE SILK SAREES",
       to: "/collection",

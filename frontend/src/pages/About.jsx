@@ -12,7 +12,7 @@ const About = () => {
       <div className='flex flex-col md:flex-row items-center gap-12 mb-20'>
         {/* Left: Brand Image */}
         <div className='w-full md:w-1/2 h-[450px] sm:h-[550px] rounded-2xl overflow-hidden shadow-md border border-gold/15 p-1 bg-white'>
-          <img src={about_img} alt="About Koskii" className='w-full h-full object-cover rounded-xl' />
+          <img src={about_img} alt="About Sujata Threads" className='w-full h-full object-cover rounded-xl' />
         </div>
 
         {/* Right: Brand Text */}
@@ -21,10 +21,10 @@ const About = () => {
             Crafting Elegance for a Decade
           </h3>
           <p>
-            At Koskii, we believe that traditional Indian wear is not just clothing; it is a celebration of heritage, colors, and craftsmanship. Founded a decade ago, our mission has been to curate the most exquisite collection of sarees, unstitched salwar suits, and bridal lehengas, sourced directly from weaving hubs across the country.
+            At Sujata Threads, we believe that traditional Indian wear is not just clothing; it is a celebration of heritage, colors, and craftsmanship. Founded a decade ago, our mission has been to curate the most exquisite collection of sarees, unstitched salwar suits, and bridal lehengas, sourced directly from weaving hubs across the country.
           </p>
           <p>
-            Each piece in our collection is handpicked by designer experts, ensuring that the threads, zariwork, and fabrics reflect the peak of quality and style. Whether you are dressing up for a festive puja, an office celebration, or your own wedding day, Koskii promises to make you feel premium.
+            Each piece in our collection is handpicked by designer experts, ensuring that the threads, zariwork, and fabrics reflect the peak of quality and style. Whether you are dressing up for a festive puja, an office celebration, or your own wedding day, Sujata Threads promises to make you feel premium.
           </p>
           <div className='border-l-2 border-gold pl-4 mt-2 italic text-gray-500'>
             "Elegance is not about being noticed, it's about being remembered. We build styles that cherish your memories forever."

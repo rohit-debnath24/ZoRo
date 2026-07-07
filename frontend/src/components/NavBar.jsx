@@ -61,7 +61,7 @@ const NavBar = () => {
                             <circle cx="50" cy="50" r="10" stroke="currentColor" strokeWidth="3"/>
                             <circle cx="50" cy="50" r="4" fill="currentColor"/>
                         </svg>
-                        <span className="font-prata text-2xl sm:text-3xl tracking-widest text-charcoal font-semibold lowercase">koskii</span>
+                        <span className="font-prata text-2xl sm:text-3xl tracking-widest text-charcoal font-semibold lowercase">sujata threads</span>
                     </Link>
                 </div>
 
@@ -120,7 +120,7 @@ const NavBar = () => {
                     {/* Drawer Content */}
                     <div className='relative w-80 max-w-sm bg-white h-full shadow-2xl flex flex-col p-6 transition-transform duration-300 animate-slide-in'>
                         <div className='flex items-center justify-between pb-6 border-b border-gray-100'>
-                            <span className='font-prata text-xl tracking-wider text-charcoal font-semibold lowercase'>koskii</span>
+                            <span className='font-prata text-xl tracking-wider text-charcoal font-semibold lowercase'>sujata threads</span>
                             <button onClick={() => setVisible(false)} className='text-charcoal hover:text-crimson' aria-label="Close menu">
                                 <svg className='w-6 h-6' fill='none' stroke='currentColor' viewBox='0 0 24 24'>
                                     <path strokeLinecap='round' strokeLinejoin='round' strokeWidth='2' d='M6 18L18 6M6 6l12 12'></path>
@@ -134,7 +134,7 @@ const NavBar = () => {
                             <NavLink className={({isActive}) => `text-lg tracking-widest font-medium hover:text-gold transition-colors ${isActive ? 'text-gold' : 'text-charcoal'}`} onClick={() => setVisible(false)} to='/contact'>CONTACT</NavLink>
                         </nav>
                         <div className='mt-auto pt-6 border-t border-gray-100 text-xs text-gray-400'>
-                            <p>© 2026 Koskii. All Rights Reserved.</p>
+                            <p>© 2026 Sujata Threads. All Rights Reserved.</p>
                         </div>
                     </div>
                 </div>

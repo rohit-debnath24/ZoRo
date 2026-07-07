@@ -15,10 +15,10 @@ const Footer = () => {
                             <circle cx="50" cy="50" r="10" stroke="currentColor" strokeWidth="4"/>
                             <circle cx="50" cy="50" r="4" fill="currentColor"/>
                         </svg>
-                        <span className="font-prata text-2xl tracking-widest text-gold font-semibold lowercase">koskii</span>
+                        <span className="font-prata text-2xl tracking-widest text-gold font-semibold lowercase">sujata threads</span>
                     </div>
                     <p className='text-gray-400 max-w-sm leading-relaxed'>
-                        Celebrating a decade of premium design, Koskii is your ultimate destination for luxury Indian traditional wear. We specialize in bringing handpicked sarees, lehengas, and unstitched dress materials to redefine your festive look.
+                        Celebrating a decade of premium design, Sujata Threads is your ultimate destination for luxury Indian traditional wear. We specialize in bringing handpicked sarees, lehengas, and unstitched dress materials to redefine your festive look.
                     </p>
                 </div>
 
@@ -39,7 +39,7 @@ const Footer = () => {
                     <ul className='flex flex-col gap-2.5 text-gray-400'>
                         <li className='hover:text-gold transition-colors duration-200'>Call: +91 7029089847</li>
                         <li className='hover:text-gold transition-colors duration-200'>Email: SujataDebnath@gmail.com</li>
-                        <li className='hover:text-gold transition-colors duration-200'>Instagram: @koskii_ethnic</li>
+                        <li className='hover:text-gold transition-colors duration-200'>Instagram: @sujata_threads</li>
                     </ul>
                 </div>
             </div>
@@ -47,7 +47,7 @@ const Footer = () => {
             {/* Copyright block */}
             <div className='mt-16 pt-6 border-t border-white/5'>
                 <p className='text-center text-xs text-gray-500'>
-                    All Copyrights Reserved © 2026 Koskii. Designed by Rohit Debnath.
+                    All Copyrights Reserved © 2026 Sujata Threads. Designed by Rohit Debnath.
                 </p>
             </div>
         </footer>

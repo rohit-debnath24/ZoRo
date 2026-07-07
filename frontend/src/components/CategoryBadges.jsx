@@ -1,7 +1,7 @@
 import React from 'react'
 import { Link } from 'react-router-dom'
-import koskii_cat_saree from '../assets/koskii_cat_saree.png'
-import koskii_cat_dress_materials from '../assets/koskii_cat_dress_materials.png'
+import sujata_threads_cat_saree from '../assets/sujata_threads_cat_saree.png'
+import sujata_threads_cat_dress_materials from '../assets/sujata_threads_cat_dress_materials.png'
 import p_img10 from '../assets/p_img10.png'
 import p_img11 from '../assets/p_img11.png'
 import p_img12 from '../assets/p_img12.png'
@@ -16,13 +16,13 @@ const CategoryBadges = () => {
     {
       type: 'image',
       title: 'SAREES',
-      image: koskii_cat_saree,
+      image: sujata_threads_cat_saree,
       to: '/collection?category=Sarees',
     },
     {
       type: 'image',
       title: 'DRESS MATERIALS',
-      image: koskii_cat_dress_materials,
+      image: sujata_threads_cat_dress_materials,
       to: '/collection?category=Dress-Materials',
     },
     {

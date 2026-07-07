@@ -1,12 +1,12 @@
 import React from 'react'
 import { Link } from 'react-router-dom'
-import koskii_promo_banner from '../assets/koskii_promo_banner.png'
+import sujata_threads_promo_banner from '../assets/sujata_threads_promo_banner.png'
 
 const PromoBanner = () => {
   return (
     <div className='relative w-full h-[280px] sm:h-[350px] md:h-[400px] lg:h-[450px] overflow-hidden my-16'>
       <img
-        src={koskii_promo_banner}
+        src={sujata_threads_promo_banner}
         alt="Kurta Sets Promo Banner"
         className='w-full h-full object-cover object-center'
       />

@@ -12,7 +12,7 @@ const Contact = () => {
       <div className='flex flex-col md:flex-row items-center justify-between gap-12 max-w-6xl mx-auto'>
         {/* Left: Contact Image */}
         <div className='w-full md:w-1/2 h-[450px] rounded-2xl overflow-hidden shadow-md border border-gold/15 p-1 bg-white'>
-          <img src={contact_img} alt="Contact Koskii Store" className='w-full h-full object-cover rounded-xl' />
+          <img src={contact_img} alt="Contact Sujata Threads Store" className='w-full h-full object-cover rounded-xl' />
         </div>
 
         {/* Right: Contact Details and Form */}
@@ -28,7 +28,7 @@ const Contact = () => {
             </p>
             <p className='text-gray-500 text-sm mt-3'>
               <strong>Phone:</strong> +91 7029089847 <br />
-              <strong>Email:</strong> support@koskii.com
+              <strong>Email:</strong> support@sujatathreads.com
             </p>
           </div>
 
