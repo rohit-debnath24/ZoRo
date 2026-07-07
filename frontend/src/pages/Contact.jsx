@@ -22,9 +22,8 @@ const Contact = () => {
               Our Flagship Store
             </h3>
             <p className='text-gray-500 leading-relaxed text-sm sm:text-base'>
-              102, Commercial Street Road,<br />
-              Tasker Town, Shivaji Nagar,<br />
-              Bengaluru, Karnataka - 560001
+             Gourango Danga ,Near Bajaj Showroom<br />
+              Raniganj,PIN -7133358
             </p>
             <p className='text-gray-500 text-sm mt-3'>
               <strong>Phone:</strong> +91 7029089847 <br />

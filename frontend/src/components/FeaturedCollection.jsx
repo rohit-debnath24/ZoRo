@@ -3,7 +3,9 @@ import { Link, useNavigate } from 'react-router-dom'
 import { ShopContext } from '../context/ShopContext'
 import sujata_threads_hero_1 from '../assets/sujata_threads_hero_1.png'
 import sujata_threads_promo_banner from '../assets/sujata_threads_promo_banner.png'
-import p_img10 from '../assets/p_img10.png'
+import sujata_threads_cat_dress_materials from '../assets/sujata_threads_cat_dress_materials.png'
+import contact_img from '../assets/contact_img.png'
+import about_img from '../assets/about_img.png'
 
 const FeaturedCollection = () => {
   const { products } = useContext(ShopContext)
@@ -15,39 +17,37 @@ const FeaturedCollection = () => {
 
   useEffect(() => {
     if (products && products.length > 0) {
-      // Find a product for Churidar (contains "Churidar", "Material", "Unstitched", "Suit")
-      const churidarProd = products.find(p => 
-        p.name.toLowerCase().includes('churidar') || 
-        p.name.toLowerCase().includes('material') || 
-        p.name.toLowerCase().includes('unstitched') ||
-        p.name.toLowerCase().includes('suit')
-      ) || products[0];
+      // Find 5 completely unique products from the loaded list to ensure no image duplication
+      const selectedIds = new Set();
+      
+      const getUniqueProduct = (keywords, fallbackIndex) => {
+        const found = products.find(p => 
+          !selectedIds.has(p._id) && 
+          keywords.some(keyword => p.name.toLowerCase().includes(keyword))
+        );
+        if (found) {
+          selectedIds.add(found._id);
+          return found;
+        }
+        // If not found, look for any product not selected yet
+        const anyUnselected = products.find(p => !selectedIds.has(p._id));
+        if (anyUnselected) {
+          selectedIds.add(anyUnselected._id);
+          return anyUnselected;
+        }
+        // Absolute fallback
+        return products[fallbackIndex] || products[0];
+      };
 
-      // Find a product for Kurti (contains "Kurti", "Kurta")
-      const kurtiProd = products.find(p => 
-        p.name.toLowerCase().includes('kurti') || 
-        p.name.toLowerCase().includes('kurta')
-      ) || products[1] || products[0];
-
-      // Find a product for Saree (contains "Saree", "Sari")
-      const sareeProd = products.find(p => 
-        p.name.toLowerCase().includes('saree') || 
-        p.name.toLowerCase().includes('sari')
-      ) || products[2] || products[0];
-
-      // Find a product for Lehenga (contains "Lehenga")
-      const lehengaProd = products.find(p => 
-        p.name.toLowerCase().includes('lehenga')
-      ) || products[3] || products[0];
-
-      // Find a product for Gown (contains "Gown")
-      const gownProd = products.find(p => 
-        p.name.toLowerCase().includes('gown')
-      ) || products[4] || products[0];
+      const churidarProd = getUniqueProduct(['churidar', 'material', 'unstitched', 'suit'], 0);
+      const kurtiProd = getUniqueProduct(['kurti', 'kurta'], 1);
+      const sareeProd = getUniqueProduct(['saree', 'sari'], 2);
+      const lehengaProd = getUniqueProduct(['lehenga'], 3);
+      const gownProd = getUniqueProduct(['gown'], 4);
 
       const loadedSlides = [
         {
-          image: (churidarProd && churidarProd.image && churidarProd.image[0]) || sujata_threads_hero_1,
+          image: (churidarProd && churidarProd.image && churidarProd.image[0]) || sujata_threads_cat_dress_materials,
           tag: "NEW",
           category: "Churidar Collection",
           title: (churidarProd && churidarProd.name) || "Pastel Silk Churidar",
@@ -55,7 +55,7 @@ const FeaturedCollection = () => {
           to: churidarProd ? `/product/${churidarProd._id}` : "/collection",
         },
         {
-          image: (kurtiProd && kurtiProd.image && kurtiProd.image[0]) || sujata_threads_hero_1,
+          image: (kurtiProd && kurtiProd.image && kurtiProd.image[0]) || contact_img,
           tag: "TRENDING",
           category: "Kurti Collection",
           title: (kurtiProd && kurtiProd.name) || "Floral Printed Kurti",
@@ -79,7 +79,7 @@ const FeaturedCollection = () => {
           to: lehengaProd ? `/product/${lehengaProd._id}` : "/collection",
         },
         {
-          image: (gownProd && gownProd.image && gownProd.image[0]) || p_img10,
+          image: (gownProd && gownProd.image && gownProd.image[0]) || about_img,
           tag: "HOT",
           category: "Gown Collection",
           title: (gownProd && gownProd.name) || "Midnight Silk Gown",
@@ -92,7 +92,7 @@ const FeaturedCollection = () => {
     } else {
       setCarouselSlides([
         {
-          image: sujata_threads_hero_1,
+          image: sujata_threads_cat_dress_materials,
           tag: "NEW",
           category: "Churidar Collection",
           title: "Pastel Silk Churidar",
@@ -100,7 +100,7 @@ const FeaturedCollection = () => {
           to: "/collection",
         },
         {
-          image: sujata_threads_promo_banner,
+          image: contact_img,
           tag: "TRENDING",
           category: "Kurti Collection",
           title: "Floral Printed Kurti",
@@ -124,7 +124,7 @@ const FeaturedCollection = () => {
           to: "/collection",
         },
         {
-          image: sujata_threads_hero_1,
+          image: about_img,
           tag: "HOT",
           category: "Gown Collection",
           title: "Midnight Silk Gown",
